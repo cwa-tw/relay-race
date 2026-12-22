@@ -75,3 +75,7 @@ spec:
 - Output Payload 填 `baton.json`，VF 才會把接力棒收回來交給下一棒。
 - 第二到四棒只要換 `--this-runner` 的名字，並把前一棒設為上游。
 - 叢集不能直接連 Docker Hub 時，`image` 要改成你的映像庫裡的位址。
+
+## 授權
+
+以 [MIT 授權](LICENSE)釋出，可以自由使用、修改和散布，只要保留版權聲明。
